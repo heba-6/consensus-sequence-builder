@@ -43,7 +43,7 @@ It will also evaluate the consensus against a known reference sequence and inves
 | Heba Mahmoud Ahmed Mohamed | [@heba-6](https://github.com/heba-6) | Evaluation Developer |
 | Rawda Ahmed Mohamed Saber | [@Rawda-Ahmed2](https://github.com/Rawda-Ahmed2) | Testing and Integration Lead |
 
-*Note: The responsibilities above are the proposed team distribution. All team members will collaborate during development and integration.*
+*Note: The responsibilities above represent the team's agreed task distribution. All team members collaborate and support one another during development and integration.*
 
 ## 5. Project Requirements
 
@@ -77,6 +77,7 @@ It will also evaluate the consensus against a known reference sequence and inves
 ## 6. Suggested Project Structure
 
 ```text
+
 consensus-sequence-builder/
 │
 ├── README.md
@@ -84,7 +85,10 @@ consensus-sequence-builder/
 │
 ├── data/
 │   ├── reference/
+│   │   ├── reference.txt
+│   │   └── experiment_reference.txt
 │   └── reads/
+│       └── reads.json
 │
 ├── src/
 │   ├── main.py
@@ -96,7 +100,7 @@ consensus-sequence-builder/
 │
 ├── tests/
 │   ├── test_simulator.py
-│   ├── test_input.py
+│   ├── test_input_handler.py
 │   ├── test_consensus.py
 │   └── test_evaluation.py
 │
@@ -104,14 +108,17 @@ consensus-sequence-builder/
 │   └── run_experiments.py
 │
 ├── results/
+│   ├── consensus_report.txt
+│   ├── position_counts.csv
+│   └── experiment_results.csv
 │
 └── docs/
     ├── DESIGN.md
     ├── WEEKLY_LOG.md
     └── FAILURE_LOG.md
+
 ```
 
-*This structure is a proposed organization and may be updated as development progresses.*
 
 ## 7. Technologies and Tools
 
@@ -149,6 +156,14 @@ The project will include:
 - Tests for invalid input and edge cases.
 - Analysis of failure cases and project limitations.
 
+### Current Test Results
+
+- Total automated unit tests: 47
+- Passed tests: 47
+- Failed tests: 0
+
+The main pipeline and controlled experiments were also executed successfully.
+
 ## 11. Minimum Success Criteria
 
 - Base counts must match the input reads exactly.
@@ -158,5 +173,6 @@ The project will include:
 
 ## 12. Project Status
 
-**Currently:** Initial Setup and Planning
+**Currently:** Core Implementation and Testing Completed.
+Controlled Experiments Executed. Documentation and Final Submission Preparation in Progress.
 

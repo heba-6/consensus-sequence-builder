@@ -1,0 +1,46 @@
+
+CONSENSUS SEQUENCE BUILDER REPORT
+=================================
+
+Reference sequence:
+ATCGATCGATCG
+
+Consensus sequence:
+ATCGATCGNNNN
+
+Reference length:
+12
+
+Number of reads:
+4
+
+Consensus settings:
+Minimum depth: 3
+Minimum confidence: 0.6
+
+Accuracy:
+100.00%
+
+Comparable positions:
+8
+
+Substitution count:
+0
+
+Substitutions:
+[]
+
+Edit distance:
+4
+
+Unresolved positions:
+[8, 9, 10, 11]
+
+Tie positions:
+[]
+
+Low-confidence positions:
+[0, 1, 5, 6, 7, 8, 9, 10, 11]
+
+Uncovered positions:
+[8, 9, 10, 11]
