@@ -1,0 +1,18 @@
+[
+    {
+        "start": 0,
+        "sequence": "ATCGA"
+    },
+    {
+        "start": 2,
+        "sequence": "CGATC"
+    },
+    {
+        "start": 4,
+        "sequence": "ATCG"
+    },
+    {
+        "start": 0,
+        "sequence": "ATCGA"
+    }
+]
